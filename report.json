@@ -1,0 +1,287 @@
+{
+  "groups": {
+    "new": [
+      {
+        "sku": "PBM-810",
+        "name": "Грипсы",
+        "sources": {
+          "catalog": [],
+          "supplier": [
+            {
+              "file": "supplier.csv",
+              "line": 9,
+              "raw": "PBM-810;Грипсы;1790;1;4"
+            }
+          ]
+        },
+        "unavailable_for_publication": false,
+        "identical_duplicates_merged": 0,
+        "price": "1790",
+        "stock": 4
+      }
+    ],
+    "price_changes": [
+      {
+        "sku": "PBM-101",
+        "name": "Свеча",
+        "sources": {
+          "catalog": [
+            {
+              "file": "catalog.csv",
+              "line": 2,
+              "raw": "PBM-101;240;6"
+            }
+          ],
+          "supplier": [
+            {
+              "file": "supplier.csv",
+              "line": 2,
+              "raw": "pbm-101 ;Свеча;260;1;9"
+            },
+            {
+              "file": "supplier.csv",
+              "line": 11,
+              "raw": "PBM-101;Свеча;260;1;9"
+            }
+          ]
+        },
+        "unavailable_for_publication": false,
+        "identical_duplicates_merged": 1,
+        "old_price": "240",
+        "new_price": "260",
+        "delta": "+20"
+      },
+      {
+        "sku": "PBM-205",
+        "name": "Трос",
+        "sources": {
+          "catalog": [
+            {
+              "file": "catalog.csv",
+              "line": 3,
+              "raw": "PBM-205;220;2"
+            }
+          ],
+          "supplier": [
+            {
+              "file": "supplier.csv",
+              "line": 3,
+              "raw": "PBM-205;Трос;2400;10;2"
+            }
+          ]
+        },
+        "unavailable_for_publication": false,
+        "identical_duplicates_merged": 0,
+        "old_price": "220",
+        "new_price": "240",
+        "delta": "+20"
+      }
+    ],
+    "stock_changes": [
+      {
+        "sku": "PBM-101",
+        "name": "Свеча",
+        "sources": {
+          "catalog": [
+            {
+              "file": "catalog.csv",
+              "line": 2,
+              "raw": "PBM-101;240;6"
+            }
+          ],
+          "supplier": [
+            {
+              "file": "supplier.csv",
+              "line": 2,
+              "raw": "pbm-101 ;Свеча;260;1;9"
+            },
+            {
+              "file": "supplier.csv",
+              "line": 11,
+              "raw": "PBM-101;Свеча;260;1;9"
+            }
+          ]
+        },
+        "unavailable_for_publication": false,
+        "identical_duplicates_merged": 1,
+        "old_stock": 6,
+        "new_stock": 9,
+        "delta": "+3"
+      },
+      {
+        "sku": "PBM-205",
+        "name": "Трос",
+        "sources": {
+          "catalog": [
+            {
+              "file": "catalog.csv",
+              "line": 3,
+              "raw": "PBM-205;220;2"
+            }
+          ],
+          "supplier": [
+            {
+              "file": "supplier.csv",
+              "line": 3,
+              "raw": "PBM-205;Трос;2400;10;2"
+            }
+          ]
+        },
+        "unavailable_for_publication": false,
+        "identical_duplicates_merged": 0,
+        "old_stock": 2,
+        "new_stock": 20,
+        "delta": "+18"
+      },
+      {
+        "sku": "PBM-410",
+        "name": "Колодки",
+        "sources": {
+          "catalog": [
+            {
+              "file": "catalog.csv",
+              "line": 5,
+              "raw": "PBM-410;900;3"
+            }
+          ],
+          "supplier": [
+            {
+              "file": "supplier.csv",
+              "line": 6,
+              "raw": "PBM-410;Колодки;900;1;0"
+            }
+          ]
+        },
+        "unavailable_for_publication": true,
+        "identical_duplicates_merged": 0,
+        "old_stock": 3,
+        "new_stock": 0,
+        "delta": "-3"
+      }
+    ],
+    "unchanged": [
+      {
+        "sku": "PBM-700",
+        "name": "Фильтр",
+        "sources": {
+          "catalog": [
+            {
+              "file": "catalog.csv",
+              "line": 7,
+              "raw": "PBM-700;600;8"
+            }
+          ],
+          "supplier": [
+            {
+              "file": "supplier.csv",
+              "line": 8,
+              "raw": "PBM-700;Фильтр;600;1;8"
+            }
+          ]
+        },
+        "unavailable_for_publication": false,
+        "identical_duplicates_merged": 0,
+        "price": "600",
+        "stock": 8
+      }
+    ],
+    "review": [
+      {
+        "sku": "PBM-310",
+        "name": "Цепь",
+        "sources": {
+          "catalog": [
+            {
+              "file": "catalog.csv",
+              "line": 4,
+              "raw": "PBM-310;1050;4"
+            }
+          ],
+          "supplier": [
+            {
+              "file": "supplier.csv",
+              "line": 4,
+              "raw": "PBM-310;Цепь;1100;1;5"
+            },
+            {
+              "file": "supplier.csv",
+              "line": 5,
+              "raw": "PBM-310;Цепь;1180;1;5"
+            }
+          ]
+        },
+        "reasons": [
+          {
+            "side": "прайс",
+            "code": "conflict_duplicate",
+            "message": "конфликтующие дубли в supplier.csv (строк: 2), различаются: цена_упаковки"
+          }
+        ]
+      },
+      {
+        "sku": "PBM-520",
+        "name": "Звезда",
+        "sources": {
+          "catalog": [
+            {
+              "file": "catalog.csv",
+              "line": 6,
+              "raw": "PBM-520;1450;2"
+            }
+          ],
+          "supplier": [
+            {
+              "file": "supplier.csv",
+              "line": 7,
+              "raw": "PBM-520;Звезда;;1;3"
+            }
+          ]
+        },
+        "reasons": [
+          {
+            "side": "прайс",
+            "code": "empty_price",
+            "message": "пустая цена упаковки"
+          }
+        ]
+      },
+      {
+        "sku": "PBM-820",
+        "name": "Рычаг",
+        "sources": {
+          "catalog": [],
+          "supplier": [
+            {
+              "file": "supplier.csv",
+              "line": 10,
+              "raw": "PBM-820;Рычаг;300;0;3"
+            }
+          ]
+        },
+        "reasons": [
+          {
+            "side": "прайс",
+            "code": "zero_pack",
+            "message": "нулевая фасовка (штук в упаковке = 0)"
+          }
+        ]
+      }
+    ],
+    "missing_in_supplier": []
+  },
+  "unavailable_for_publication": [
+    "PBM-410"
+  ],
+  "inputs": {
+    "catalog": {
+      "file": "catalog.csv",
+      "rows": 6,
+      "skus": 6
+    },
+    "supplier": {
+      "file": "supplier.csv",
+      "rows": 10,
+      "skus": 8
+    }
+  }
+}
